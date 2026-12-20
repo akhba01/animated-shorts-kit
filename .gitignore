@@ -1,0 +1,6 @@
+# Keep the kit small: dependencies, caches and logs are regenerated, never shipped.
+node_modules/
+.tmp/
+__pycache__/
+*.log
+.DS_Store

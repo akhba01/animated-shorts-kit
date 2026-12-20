@@ -1,0 +1,727 @@
+﻿{
+    "voice":  "Microsoft Zira Desktop",
+    "rate":  5,
+    "narration":  "Mira could rewind one minute of regret. All it took was one turn of the brass watch. At dusk, a boy ran for the last train and slipped. She turned the crown. The rain jumped backwards, and he caught the door. But the photograph inside her watch went pale. Every minute she took back, she paid with a memory. The station clock struck seven. A little girl stood alone, a paper boat in her hands. Her father was still on the platform, behind the glass. Mira opened the watch. One turn left. One face left to lose. She turned it. The train waited. The girl ran into her father\u0027s arms. Mira stood in the rain, remembering nothing. She smiled anyway.",
+    "words":  [
+                  {
+                      "w":  "Mira",
+                      "pos":  0,
+                      "len":  4,
+                      "t":  0.075
+                  },
+                  {
+                      "w":  "could",
+                      "pos":  5,
+                      "len":  5,
+                      "t":  0.358
+                  },
+                  {
+                      "w":  "rewind",
+                      "pos":  11,
+                      "len":  6,
+                      "t":  0.509
+                  },
+                  {
+                      "w":  "one",
+                      "pos":  18,
+                      "len":  3,
+                      "t":  0.826
+                  },
+                  {
+                      "w":  "minute",
+                      "pos":  22,
+                      "len":  6,
+                      "t":  0.991
+                  },
+                  {
+                      "w":  "of",
+                      "pos":  29,
+                      "len":  2,
+                      "t":  1.205
+                  },
+                  {
+                      "w":  "regret",
+                      "pos":  32,
+                      "len":  6,
+                      "t":  1.301
+                  },
+                  {
+                      "w":  "All",
+                      "pos":  40,
+                      "len":  3,
+                      "t":  2.362
+                  },
+                  {
+                      "w":  "it",
+                      "pos":  44,
+                      "len":  2,
+                      "t":  2.507
+                  },
+                  {
+                      "w":  "took",
+                      "pos":  47,
+                      "len":  4,
+                      "t":  2.596
+                  },
+                  {
+                      "w":  "was",
+                      "pos":  52,
+                      "len":  3,
+                      "t":  2.782
+                  },
+                  {
+                      "w":  "one",
+                      "pos":  56,
+                      "len":  3,
+                      "t":  2.92
+                  },
+                  {
+                      "w":  "turn",
+                      "pos":  60,
+                      "len":  4,
+                      "t":  3.099
+                  },
+                  {
+                      "w":  "of",
+                      "pos":  65,
+                      "len":  2,
+                      "t":  3.319
+                  },
+                  {
+                      "w":  "the",
+                      "pos":  68,
+                      "len":  3,
+                      "t":  3.388
+                  },
+                  {
+                      "w":  "brass",
+                      "pos":  72,
+                      "len":  5,
+                      "t":  3.457
+                  },
+                  {
+                      "w":  "watch",
+                      "pos":  78,
+                      "len":  5,
+                      "t":  3.74
+                  },
+                  {
+                      "w":  "At",
+                      "pos":  85,
+                      "len":  2,
+                      "t":  4.766
+                  },
+                  {
+                      "w":  "dusk",
+                      "pos":  88,
+                      "len":  4,
+                      "t":  4.876
+                  },
+                  {
+                      "w":  "a",
+                      "pos":  94,
+                      "len":  1,
+                      "t":  5.524
+                  },
+                  {
+                      "w":  "boy",
+                      "pos":  96,
+                      "len":  3,
+                      "t":  5.579
+                  },
+                  {
+                      "w":  "ran",
+                      "pos":  100,
+                      "len":  3,
+                      "t":  5.779
+                  },
+                  {
+                      "w":  "for",
+                      "pos":  104,
+                      "len":  3,
+                      "t":  5.999
+                  },
+                  {
+                      "w":  "the",
+                      "pos":  108,
+                      "len":  3,
+                      "t":  6.124
+                  },
+                  {
+                      "w":  "last",
+                      "pos":  112,
+                      "len":  4,
+                      "t":  6.199
+                  },
+                  {
+                      "w":  "train",
+                      "pos":  117,
+                      "len":  5,
+                      "t":  6.454
+                  },
+                  {
+                      "w":  "and",
+                      "pos":  123,
+                      "len":  3,
+                      "t":  6.688
+                  },
+                  {
+                      "w":  "slipped",
+                      "pos":  127,
+                      "len":  7,
+                      "t":  6.799
+                  },
+                  {
+                      "w":  "She",
+                      "pos":  136,
+                      "len":  3,
+                      "t":  7.86
+                  },
+                  {
+                      "w":  "turned",
+                      "pos":  140,
+                      "len":  6,
+                      "t":  8.039
+                  },
+                  {
+                      "w":  "the",
+                      "pos":  147,
+                      "len":  3,
+                      "t":  8.314
+                  },
+                  {
+                      "w":  "crown",
+                      "pos":  151,
+                      "len":  5,
+                      "t":  8.383
+                  },
+                  {
+                      "w":  "The",
+                      "pos":  158,
+                      "len":  3,
+                      "t":  9.43
+                  },
+                  {
+                      "w":  "rain",
+                      "pos":  162,
+                      "len":  4,
+                      "t":  9.527
+                  },
+                  {
+                      "w":  "jumped",
+                      "pos":  167,
+                      "len":  6,
+                      "t":  9.706
+                  },
+                  {
+                      "w":  "backwards",
+                      "pos":  174,
+                      "len":  9,
+                      "t":  9.94
+                  },
+                  {
+                      "w":  "and",
+                      "pos":  185,
+                      "len":  3,
+                      "t":  10.732
+                  },
+                  {
+                      "w":  "he",
+                      "pos":  189,
+                      "len":  2,
+                      "t":  10.808
+                  },
+                  {
+                      "w":  "caught",
+                      "pos":  192,
+                      "len":  6,
+                      "t":  10.932
+                  },
+                  {
+                      "w":  "the",
+                      "pos":  199,
+                      "len":  3,
+                      "t":  11.145
+                  },
+                  {
+                      "w":  "door",
+                      "pos":  203,
+                      "len":  4,
+                      "t":  11.221
+                  },
+                  {
+                      "w":  "But",
+                      "pos":  209,
+                      "len":  3,
+                      "t":  12.172
+                  },
+                  {
+                      "w":  "the",
+                      "pos":  213,
+                      "len":  3,
+                      "t":  12.282
+                  },
+                  {
+                      "w":  "photograph",
+                      "pos":  217,
+                      "len":  10,
+                      "t":  12.358
+                  },
+                  {
+                      "w":  "inside",
+                      "pos":  228,
+                      "len":  6,
+                      "t":  12.84
+                  },
+                  {
+                      "w":  "her",
+                      "pos":  235,
+                      "len":  3,
+                      "t":  13.143
+                  },
+                  {
+                      "w":  "watch",
+                      "pos":  239,
+                      "len":  5,
+                      "t":  13.26
+                  },
+                  {
+                      "w":  "went",
+                      "pos":  245,
+                      "len":  4,
+                      "t":  13.487
+                  },
+                  {
+                      "w":  "pale",
+                      "pos":  250,
+                      "len":  4,
+                      "t":  13.666
+                  },
+                  {
+                      "w":  "Every",
+                      "pos":  256,
+                      "len":  5,
+                      "t":  14.645
+                  },
+                  {
+                      "w":  "minute",
+                      "pos":  262,
+                      "len":  6,
+                      "t":  14.851
+                  },
+                  {
+                      "w":  "she",
+                      "pos":  269,
+                      "len":  3,
+                      "t":  15.072
+                  },
+                  {
+                      "w":  "took",
+                      "pos":  273,
+                      "len":  4,
+                      "t":  15.216
+                  },
+                  {
+                      "w":  "back",
+                      "pos":  278,
+                      "len":  4,
+                      "t":  15.396
+                  },
+                  {
+                      "w":  "she",
+                      "pos":  284,
+                      "len":  3,
+                      "t":  16.002
+                  },
+                  {
+                      "w":  "paid",
+                      "pos":  288,
+                      "len":  4,
+                      "t":  16.16
+                  },
+                  {
+                      "w":  "with",
+                      "pos":  293,
+                      "len":  4,
+                      "t":  16.388
+                  },
+                  {
+                      "w":  "a",
+                      "pos":  298,
+                      "len":  1,
+                      "t":  16.498
+                  },
+                  {
+                      "w":  "memory",
+                      "pos":  300,
+                      "len":  6,
+                      "t":  16.532
+                  },
+                  {
+                      "w":  "The",
+                      "pos":  308,
+                      "len":  3,
+                      "t":  17.579
+                  },
+                  {
+                      "w":  "station",
+                      "pos":  312,
+                      "len":  7,
+                      "t":  17.648
+                  },
+                  {
+                      "w":  "clock",
+                      "pos":  320,
+                      "len":  5,
+                      "t":  18.02
+                  },
+                  {
+                      "w":  "struck",
+                      "pos":  326,
+                      "len":  6,
+                      "t":  18.275
+                  },
+                  {
+                      "w":  "seven",
+                      "pos":  333,
+                      "len":  5,
+                      "t":  18.523
+                  },
+                  {
+                      "w":  "A",
+                      "pos":  340,
+                      "len":  1,
+                      "t":  19.557
+                  },
+                  {
+                      "w":  "little",
+                      "pos":  342,
+                      "len":  6,
+                      "t":  19.66
+                  },
+                  {
+                      "w":  "girl",
+                      "pos":  349,
+                      "len":  4,
+                      "t":  19.867
+                  },
+                  {
+                      "w":  "stood",
+                      "pos":  354,
+                      "len":  5,
+                      "t":  20.087
+                  },
+                  {
+                      "w":  "alone",
+                      "pos":  360,
+                      "len":  5,
+                      "t":  20.287
+                  },
+                  {
+                      "w":  "a",
+                      "pos":  367,
+                      "len":  1,
+                      "t":  20.955
+                  },
+                  {
+                      "w":  "paper",
+                      "pos":  369,
+                      "len":  5,
+                      "t":  21.01
+                  },
+                  {
+                      "w":  "boat",
+                      "pos":  375,
+                      "len":  4,
+                      "t":  21.293
+                  },
+                  {
+                      "w":  "in",
+                      "pos":  380,
+                      "len":  2,
+                      "t":  21.499
+                  },
+                  {
+                      "w":  "her",
+                      "pos":  383,
+                      "len":  3,
+                      "t":  21.582
+                  },
+                  {
+                      "w":  "hands",
+                      "pos":  387,
+                      "len":  5,
+                      "t":  21.685
+                  },
+                  {
+                      "w":  "Her",
+                      "pos":  394,
+                      "len":  3,
+                      "t":  22.781
+                  },
+                  {
+                      "w":  "father",
+                      "pos":  398,
+                      "len":  6,
+                      "t":  22.891
+                  },
+                  {
+                      "w":  "was",
+                      "pos":  405,
+                      "len":  3,
+                      "t":  23.187
+                  },
+                  {
+                      "w":  "still",
+                      "pos":  409,
+                      "len":  5,
+                      "t":  23.318
+                  },
+                  {
+                      "w":  "on",
+                      "pos":  415,
+                      "len":  2,
+                      "t":  23.518
+                  },
+                  {
+                      "w":  "the",
+                      "pos":  418,
+                      "len":  3,
+                      "t":  23.628
+                  },
+                  {
+                      "w":  "platform",
+                      "pos":  422,
+                      "len":  8,
+                      "t":  23.697
+                  },
+                  {
+                      "w":  "behind",
+                      "pos":  432,
+                      "len":  6,
+                      "t":  24.578
+                  },
+                  {
+                      "w":  "the",
+                      "pos":  439,
+                      "len":  3,
+                      "t":  24.875
+                  },
+                  {
+                      "w":  "glass",
+                      "pos":  443,
+                      "len":  5,
+                      "t":  24.95
+                  },
+                  {
+                      "w":  "Mira",
+                      "pos":  450,
+                      "len":  4,
+                      "t":  26.053
+                  },
+                  {
+                      "w":  "opened",
+                      "pos":  455,
+                      "len":  6,
+                      "t":  26.376
+                  },
+                  {
+                      "w":  "the",
+                      "pos":  462,
+                      "len":  3,
+                      "t":  26.604
+                  },
+                  {
+                      "w":  "watch",
+                      "pos":  466,
+                      "len":  5,
+                      "t":  26.679
+                  },
+                  {
+                      "w":  "One",
+                      "pos":  473,
+                      "len":  3,
+                      "t":  27.727
+                  },
+                  {
+                      "w":  "turn",
+                      "pos":  477,
+                      "len":  4,
+                      "t":  27.899
+                  },
+                  {
+                      "w":  "left",
+                      "pos":  482,
+                      "len":  4,
+                      "t":  28.133
+                  },
+                  {
+                      "w":  "One",
+                      "pos":  488,
+                      "len":  3,
+                      "t":  29.111
+                  },
+                  {
+                      "w":  "face",
+                      "pos":  492,
+                      "len":  4,
+                      "t":  29.284
+                  },
+                  {
+                      "w":  "left",
+                      "pos":  497,
+                      "len":  4,
+                      "t":  29.566
+                  },
+                  {
+                      "w":  "to",
+                      "pos":  502,
+                      "len":  2,
+                      "t":  29.759
+                  },
+                  {
+                      "w":  "lose",
+                      "pos":  505,
+                      "len":  4,
+                      "t":  29.855
+                  },
+                  {
+                      "w":  "She",
+                      "pos":  511,
+                      "len":  3,
+                      "t":  30.875
+                  },
+                  {
+                      "w":  "turned",
+                      "pos":  515,
+                      "len":  6,
+                      "t":  31.054
+                  },
+                  {
+                      "w":  "it",
+                      "pos":  522,
+                      "len":  2,
+                      "t":  31.336
+                  },
+                  {
+                      "w":  "The",
+                      "pos":  526,
+                      "len":  3,
+                      "t":  32.177
+                  },
+                  {
+                      "w":  "train",
+                      "pos":  530,
+                      "len":  5,
+                      "t":  32.253
+                  },
+                  {
+                      "w":  "waited",
+                      "pos":  536,
+                      "len":  6,
+                      "t":  32.515
+                  },
+                  {
+                      "w":  "The",
+                      "pos":  544,
+                      "len":  3,
+                      "t":  33.465
+                  },
+                  {
+                      "w":  "girl",
+                      "pos":  548,
+                      "len":  4,
+                      "t":  33.541
+                  },
+                  {
+                      "w":  "ran",
+                      "pos":  553,
+                      "len":  3,
+                      "t":  33.775
+                  },
+                  {
+                      "w":  "into",
+                      "pos":  557,
+                      "len":  4,
+                      "t":  33.961
+                  },
+                  {
+                      "w":  "her",
+                      "pos":  562,
+                      "len":  3,
+                      "t":  34.133
+                  },
+                  {
+                      "w":  "father\u0027s",
+                      "pos":  566,
+                      "len":  8,
+                      "t":  34.237
+                  },
+                  {
+                      "w":  "arms",
+                      "pos":  575,
+                      "len":  4,
+                      "t":  34.581
+                  },
+                  {
+                      "w":  "Mira",
+                      "pos":  581,
+                      "len":  4,
+                      "t":  35.614
+                  },
+                  {
+                      "w":  "stood",
+                      "pos":  586,
+                      "len":  5,
+                      "t":  35.897
+                  },
+                  {
+                      "w":  "in",
+                      "pos":  592,
+                      "len":  2,
+                      "t":  36.097
+                  },
+                  {
+                      "w":  "the",
+                      "pos":  595,
+                      "len":  3,
+                      "t":  36.166
+                  },
+                  {
+                      "w":  "rain",
+                      "pos":  599,
+                      "len":  4,
+                      "t":  36.262
+                  },
+                  {
+                      "w":  "remembering",
+                      "pos":  605,
+                      "len":  11,
+                      "t":  36.889
+                  },
+                  {
+                      "w":  "nothing",
+                      "pos":  617,
+                      "len":  7,
+                      "t":  37.323
+                  },
+                  {
+                      "w":  "She",
+                      "pos":  626,
+                      "len":  3,
+                      "t":  38.315
+                  },
+                  {
+                      "w":  "smiled",
+                      "pos":  630,
+                      "len":  6,
+                      "t":  38.494
+                  },
+                  {
+                      "w":  "anyway",
+                      "pos":  637,
+                      "len":  6,
+                      "t":  38.818
+                  }
+              ]
+}

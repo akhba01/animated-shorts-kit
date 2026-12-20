@@ -1,0 +1,11 @@
+  5.83s CUT    change 30 (around 2)
+ 15.43s CUT    change 52 (around 2)
+ 21.60s CUT    change 37 (around 2)
+ 27.23s CUT    change 45 (around 2)
+ 32.70s CUT    change 44 (around 2)
+ 36.93s CUT    change 63 (around 3)
+ 38.73s POP    4.5% of the frame jumped in one frame
+ 41.50s CUT    change 70 (around 2)
+ 51.93s POP    1.1% of the frame jumped in one frame
+ 54.30s CUT    change 45 (around 2)
+ 58.83s CUT    change 39 (around 2)

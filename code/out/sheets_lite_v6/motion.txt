@@ -1,0 +1,21 @@
+  5.73s CUT    change 60 (around 9)
+ 11.37s CUT    change 66 (around 12)
+ 14.97s CUT    change 65 (around 13)
+ 16.30s POP    1.5% of the frame jumped in one frame
+ 18.43s CUT    change 61 (around 3)
+ 22.83s CUT    change 58 (around 3)
+ 30.07s CUT    change 68 (around 6)
+ 36.37s CUT    change 70 (around 4)
+ 38.30s POP    1.1% of the frame jumped in one frame
+ 43.17s CUT    change 76 (around 7)
+ 45.50s POP    1.4% of the frame jumped in one frame
+ 45.93s POP    1.3% of the frame jumped in one frame
+ 46.13s POP    1.5% of the frame jumped in one frame
+ 46.77s CUT    change 58 (around 2)
+ 47.73s POP    2.1% of the frame jumped in one frame
+ 50.43s POP    1.9% of the frame jumped in one frame
+ 52.07s CUT    change 54 (around 4)
+ 52.33s POP    3.3% of the frame jumped in one frame
+ 52.37s POP    3.6% of the frame jumped in one frame
+ 57.20s CUT    change 61 (around 4)
+ 59.37s POP    1.7% of the frame jumped in one frame

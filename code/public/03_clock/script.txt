@@ -1,0 +1,17 @@
+[hook] The town clock was always five minutes fast, and one old man knew why.
+[stairs] Every morning at six, Elias climbed the tower stairs and wound it by hand. Forty-one steps. Nine years.
+[banker] The banker, Mr. Crane, watched him do it.
+[quote] "Five minutes fast? That's not a clock, that's a lie with hands."
+[council] "Everyone in town is late," Crane told the council. "Fire him."
+[laughed] They did. Word got around the old man was mad.
+[tailor] The tailor charged by the true hour. [customer] A customer waited, and waited, and missed her train.
+[trains] One dropped schedule. Then another. [crew] Then every train crew stopped trusting the clock.
+[october] On a cold October morning, the 7:15 ran five minutes early. Nobody knew.
+[platform] The tower clock said 7:12. [train] Nobody hurried. The train didn't wait.
+[passengers] Forty passengers left on the platform, and half were the town council.
+[turn] Elias climbed the stairs the next morning and wound the clock again.
+[see] "You see," he said, "I never kept the clock right. I kept the town right."
+[watches] "Trains don't run on your watches. They run five minutes ahead."
+[twist] That day, the council ordered the clock set forward. Permanently.
+[check] Crane checked it himself, twice. It was six minutes fast.
+[last] He never found the extra minute. But nobody in that town was late again.
